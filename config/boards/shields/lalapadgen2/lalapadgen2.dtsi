@@ -164,11 +164,11 @@
                            <&zip_scroll_scaler 1 12>,
                            <&zip_dynamic_xy_scaler>,
                            <&zip_dynamic_scroll_scaler>;
-　　　　scroller {
-    　　　　layers = <0>;
-    　　　　input-processors = <&zip_scroll_snap>;
-    　　　　process-next;
-　　　　};
+        scroller {
+            layers = <0>;
+            input-processors = <&zip_scroll_snap>;
+            process-next;
+        };
 
         lowspeedmode {
             layers = <1>,<2>;
@@ -188,11 +188,11 @@
                            <&zip_scroll_scaler 1 12>,
                            <&zip_dynamic_xy_scaler>,
                            <&zip_dynamic_scroll_scaler>;
-　　scroller {
-    　　　　layers = <0>;
-    　　　　input-processors = <&zip_scroll_snap>;
-    　　　　process-next;
-　　　　};
+        scroller {
+            layers = <0>;
+            input-processors = <&zip_scroll_snap>;
+            process-next;
+        };
 
         lowspeedmode {
             layers = <1>,<2>;
