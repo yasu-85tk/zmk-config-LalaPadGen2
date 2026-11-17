@@ -64,7 +64,7 @@
 &kp A              &kp S            &kp D         &kp F        &kp G                                        &kp H                      &kp J              &kp K        &kp L          &mt2 EQUAL MINUS
 &mt2 LEFT_SHIFT Z  &kp X            &kp C         &kp V        &kp B                                        &kp N                      &kp M              &kp COMMA    &kp PERIOD     &mt RIGHT_SHIFT SLASH
 &kp LCTRL          &kp LWIN         &kp LEFT_ALT  &lt 1 SPACE  &kp LSHIFT  &kp LANGUAGE_2  &kp LANGUAGE_1   &mt RIGHT_SHIFT BACKSPACE  &lt 2 ENTER        &none        &kp RIGHT_WIN  &kp ESCAPE
-                   &kp PRINTSCREEN  &kp RIGHT     &kp DOWN     &kp LEFT    &kp UP          &kp K_VOLUME_UP  &mkp MB4                   &kp K_VOLUME_DOWN  &mkp MB5     &kp K_MUTE
+                   &kp PRINTSCREEN  &kp RIGHT     &kp DOWN     &kp LEFT    &kp UP          &kp C_VOLUME_UP  &mkp MB4                   &kp C_VOLUME_DOWN  &mkp MB5     &kp C_MUTE
 &mkp LCLK          &mkp RCLK        &mkp MCLK                                                                                                             &mkp LCLK    &mkp RCLK      &mkp MCLK
 &mkp MB4           &mkp MB5         &kp LG(TAB)   &kp LG(D)    &kp LCTRL                                    &mkp MB4                   &mkp MB5           &kp LG(TAB)  &kp LG(D)      &kp LCTRL
             >;
@@ -75,7 +75,7 @@
             bindings = <
 &none             &kp F2             &kp UP_ARROW    &none            &none                   &kp KP_NUMLOCK    &kp KP_NUMBER_7    &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_SLASH
 &none             &kp LEFT_ARROW     &kp DOWN_ARROW  &kp RIGHT_ARROW  &none                   &kp SINGLE_QUOTE  &kp KP_NUMBER_4    &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_MULTIPLY
-&none             &none              &none           &none            &none                   &kp KP_EQUAL      &kp KP_NUMBER_1    &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_MINUS
+&none             &none              &none           &none            &none                   &kp EQUAL         &kp KP_NUMBER_1    &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_MINUS
 &none             &none              &none           &none            &none   &none   &none   &kp DELETE        &kp KP_NUMBER_0    &kp COMMA        &kp KP_DOT       &kp KP_PLUS
                   &trans             &trans          &trans           &trans  &trans  &trans  &trans            &trans             &trans           &trans
 &trans            &trans             &trans                                                                                        &trans           &trans           &trans
