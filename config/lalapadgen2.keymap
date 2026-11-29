@@ -63,7 +63,7 @@
 &kp Q              &kp W            &kp E        &kp R        &kp T                                        &kp Y                      &kp U              &kp I        &kp O          &kp P
 &kp A              &kp S            &kp D        &kp F        &kp G                                        &kp H                      &kp J              &kp K        &kp L          &mt2 RS(EQUAL) MINUS
 &mt2 LEFT_SHIFT Z  &kp X            &kp C        &kp V        &kp B                                        &kp N                      &kp M              &kp COMMA    &kp PERIOD     &mt RIGHT_SHIFT SLASH
-&kp LCTRL          &kp LEFT_ALT     &kp GRAVE    &lt 2 SPACE  &kp LSHIFT  &kp LANGUAGE_2  &kp LANGUAGE_1   &mt RIGHT_SHIFT BACKSPACE  &lt 3 ENTER        &mo 4        &kp RIGHT_WIN  &kp ESCAPE
+&kp LCTRL          &kp LEFT_ALT     &kp GRAVE    &lt 1 SPACE  &kp LSHIFT  &kp LANGUAGE_2  &kp LANGUAGE_1   &mt RIGHT_SHIFT BACKSPACE  &lt 2 ENTER        &mo 4        &kp RIGHT_WIN  &kp ESCAPE
                    &kp PRINTSCREEN  &kp RIGHT    &kp DOWN     &kp LEFT    &kp UP          &kp C_VOLUME_UP  &mkp MB4                   &kp C_VOLUME_DOWN  &mkp MB5     &kp C_MUTE
 &mkp LCLK          &mkp RCLK        &mkp MCLK                                                                                                            &mkp LCLK    &mkp RCLK      &mkp MCLK
 &mkp MB4           &mkp MB5         &kp LG(TAB)  &kp LG(D)    &kp LCTRL                                    &mkp MB4                   &mkp MB5           &kp LG(TAB)  &kp LG(D)      &kp LCTRL
