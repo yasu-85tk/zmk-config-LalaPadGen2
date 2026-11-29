@@ -111,13 +111,13 @@
 
         layer_4 {
             bindings = <
-&trans  &trans          &mmv MOVE_UP    &trans           &trans                          &trans  &trans     &trans     &trans     &trans
-&trans  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &msc SCRL_UP                    &trans  &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans
-&trans  &trans          &msc SCRL_LEFT  &msc SCRL_RIGHT  &msc SCRL_DOWN                  &trans  &mkp MB4   &mkp MB5   &trans     &trans
-&trans  &trans          &trans          &trans           &trans          &trans  &trans  &trans  &trans     &trans     &trans     &trans
-        &trans          &trans          &trans           &trans          &trans  &trans  &trans  &trans     &trans     &trans
-&trans  &trans          &trans                                                                              &trans     &trans     &trans
-&trans  &trans          &trans          &trans           &trans                          &trans  &trans     &trans     &trans     &trans
+&trans  &trans               &mmv MOVE_Y(200)     &trans            &trans                              &trans  &trans     &trans     &trans     &trans
+&trans  &mmv (MOVE_X(-200))  &mmv (MOVE_Y(-200))  &mmv MOVE_X(200)  &msc MOVE_Y(20)                     &trans  &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans
+&trans  &trans               &msc (MOVE_X(-20))   &msc MOVE_X(20)   &msc (MOVE_Y(-20))                  &trans  &mkp MB4   &mkp MB5   &trans     &trans
+&trans  &trans               &trans               &trans            &trans              &trans  &trans  &trans  &trans     &trans     &trans     &trans
+        &trans               &trans               &trans            &trans              &trans  &trans  &trans  &trans     &trans     &trans
+&trans  &trans               &trans                                                                                        &trans     &trans     &trans
+&trans  &trans               &trans               &trans            &trans                              &trans  &trans     &trans     &trans     &trans
             >;
         };
     };
