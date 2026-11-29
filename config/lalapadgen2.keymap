@@ -60,13 +60,13 @@
         DEFAULT_LAYER {
             display-name = "Default";
             bindings = <
-&kp Q              &kp W            &kp E         &kp R        &kp T                                        &kp Y                      &kp U              &kp I        &kp O          &kp P
-&kp A              &kp S            &kp D         &kp F        &kp G                                        &kp H                      &kp J              &kp K        &kp L          &mt2 EQUAL MINUS
-&mt2 LEFT_SHIFT Z  &kp X            &kp C         &kp V        &kp B                                        &kp N                      &kp M              &kp COMMA    &kp PERIOD     &mt RIGHT_SHIFT SLASH
-&kp LCTRL          &kp LWIN         &kp LEFT_ALT  &lt 1 SPACE  &kp LSHIFT  &kp LANGUAGE_2  &kp LANGUAGE_1   &mt RIGHT_SHIFT BACKSPACE  &lt 2 ENTER        &none        &kp RIGHT_WIN  &kp ESCAPE
-                   &kp PRINTSCREEN  &kp RIGHT     &kp DOWN     &kp LEFT    &kp UP          &kp C_VOLUME_UP  &mkp MB4                   &kp C_VOLUME_DOWN  &mkp MB5     &kp C_MUTE
-&mkp LCLK          &mkp RCLK        &mkp MCLK                                                                                                             &mkp LCLK    &mkp RCLK      &mkp MCLK
-&mkp MB4           &mkp MB5         &kp LG(TAB)   &kp LG(D)    &kp LCTRL                                    &mkp MB4                   &mkp MB5           &kp LG(TAB)  &kp LG(D)      &kp LCTRL
+&kp Q              &kp W            &kp E        &kp R        &kp T                                        &kp Y                      &kp U              &kp I        &kp O          &kp P
+&kp A              &kp S            &kp D        &kp F        &kp G                                        &kp H                      &kp J              &kp K        &kp L          &mt2 RS(EQUAL) MINUS
+&mt2 LEFT_SHIFT Z  &kp X            &kp C        &kp V        &kp B                                        &kp N                      &kp M              &kp COMMA    &kp PERIOD     &mt RIGHT_SHIFT SLASH
+&kp LCTRL          &kp LEFT_ALT     &kp GRAVE    &lt 1 SPACE  &kp LSHIFT  &kp LANGUAGE_2  &kp LANGUAGE_1   &mt RIGHT_SHIFT BACKSPACE  &lt 2 ENTER        &mo 4        &kp RIGHT_WIN  &kp ESCAPE
+                   &kp PRINTSCREEN  &kp RIGHT    &kp DOWN     &kp LEFT    &kp UP          &kp C_VOLUME_UP  &mkp MB4                   &kp C_VOLUME_DOWN  &mkp MB5     &kp C_MUTE
+&mkp LCLK          &mkp RCLK        &mkp MCLK                                                                                                            &mkp LCLK    &mkp RCLK      &mkp MCLK
+&mkp MB4           &mkp MB5         &kp LG(TAB)  &kp LG(D)    &kp LCTRL                                    &mkp MB4                   &mkp MB5           &kp LG(TAB)  &kp LG(D)      &kp LCTRL
             >;
         };
 
@@ -75,7 +75,7 @@
             bindings = <
 &none             &kp F2             &kp UP_ARROW    &none            &none                   &kp KP_NUMLOCK    &kp KP_NUMBER_7    &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_SLASH
 &none             &kp LEFT_ARROW     &kp DOWN_ARROW  &kp RIGHT_ARROW  &none                   &kp SINGLE_QUOTE  &kp KP_NUMBER_4    &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_MULTIPLY
-&none             &none              &none           &none            &none                   &kp EQUAL         &kp KP_NUMBER_1    &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_MINUS
+&none             &none              &none           &none            &none                   &kp RS(MINUS)     &kp KP_NUMBER_1    &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_MINUS
 &none             &none              &none           &none            &none   &none   &none   &kp DELETE        &kp KP_NUMBER_0    &kp COMMA        &kp KP_DOT       &kp KP_PLUS
                   &trans             &trans          &trans           &trans  &trans  &trans  &trans            &trans             &trans           &trans
 &trans            &trans             &trans                                                                                        &trans           &trans           &trans
@@ -86,13 +86,13 @@
         TERTIARY_LAYER {
             display-name = "tertiary_layer";
             bindings = <
-&kp F1            &kp F2            &kp F3            &kp F4            &kp F5                            &kp F6  &kp F7  &kp F8  &kp F9   &kp F10
-&kp LS(NUMBER_1)  &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &kp LS(NUMBER_4)  &kp LS(NUMBER_5)                  &none   &none   &none   &none    &none
-&kp LS(NUMBER_6)  &kp LS(N7)        &kp LS(N8)        &kp LS(NUMBER_9)  &kp LS(NUMBER_0)                  &none   &none   &none   &none    &none
-&trans            &trans            &trans            &trans            &trans            &trans  &trans  &trans  &trans  &trans  &kp F12  &kp F11
-                  &trans            &trans            &trans            &trans            &trans  &trans  &trans  &trans  &trans  &trans
-&trans            &trans            &trans                                                                                &trans  &trans   &trans
-&trans            &trans            &trans            &trans            &trans                            &trans  &trans  &trans  &trans   &trans
+&kp F1            &kp F2            &kp F3            &kp F4            &kp F5                            &kp F6         &kp F7            &kp F8             &kp F9          &kp F10
+&kp LS(NUMBER_1)  &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &kp LS(NUMBER_4)  &kp LS(NUMBER_5)                  &kp SEMICOLON  &kp SINGLE_QUOTE  &kp RIGHT_BRACKET  &kp BACKSLASH   &none
+&kp LS(NUMBER_6)  &kp LS(N7)        &kp LS(N8)        &kp LS(NUMBER_9)  &kp LS(NUMBER_0)                  &none          &kp LEFT_BRACKET  &kp SLASH          &kp UNDERSCORE  &kp RIGHT_SHIFT
+&trans            &trans            &trans            &trans            &trans            &trans  &trans  &trans         &trans            &trans             &kp F12         &kp F11
+                  &trans            &trans            &trans            &trans            &trans  &trans  &trans         &trans            &trans             &trans
+&trans            &trans            &trans                                                                                                 &trans             &trans          &trans
+&trans            &trans            &trans            &trans            &trans                            &trans         &trans            &trans             &trans          &trans
             >;
         };
 
@@ -106,6 +106,18 @@
          &trans   &trans   &trans   &trans   &trans  &trans  &trans                         &trans                         &trans                         &trans
 &trans   &trans   &trans                                                                                                   &trans                         &trans                         &trans
 &trans   &trans   &trans   &trans   &trans                   &trans                         &trans                         &trans                         &trans                         &trans
+            >;
+        };
+
+        layer_4 {
+            bindings = <
+&trans  &trans          &mmv MOVE_UP    &trans           &trans                          &trans  &trans     &trans     &trans     &trans
+&trans  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &msc SCRL_UP                    &trans  &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans
+&trans  &trans          &msc SCRL_LEFT  &msc SCRL_RIGHT  &msc SCRL_DOWN                  &trans  &mkp MB4   &mkp MB5   &trans     &trans
+&trans  &trans          &trans          &trans           &trans          &trans  &trans  &trans  &trans     &trans     &trans     &trans
+        &trans          &trans          &trans           &trans          &trans  &trans  &trans  &trans     &trans     &trans
+&trans  &trans          &trans                                                                              &trans     &trans     &trans
+&trans  &trans          &trans          &trans           &trans                          &trans  &trans     &trans     &trans     &trans
             >;
         };
     };
